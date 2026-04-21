@@ -183,3 +183,8 @@ npm run dev      # → http://localhost:5173
 │   ├── nginx.conf
 │   └── package.json
 └── docker-compose.yml
+
+## Project deployment
+
+https://dummyapp-rrr1.onrender.com/docs
+https://dummyapp-1-yrfj.onrender.com/users
